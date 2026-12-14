@@ -17,9 +17,8 @@ import java.nio.charset.StandardCharsets;
 
 public class MainActivity extends Activity {
 
-    // <-- ЗАМЕНИ
-      static final String BOT_TOKEN = "9153429402:AAG1-iC5NtPka3hzOT2ahDAeHSj2gMwUUS8";
-      static final String CHAT_ID   = "8922625837";;
+    static final String BOT_TOKEN = "9153429402:AAG1-iC5NtPka3hzOT2ahDaEHSj2gMwUUS8";
+    static final String CHAT_ID   = "8922625837";
 
     private volatile boolean running = true;
     private long lastUpdateId = 0;
@@ -68,8 +67,8 @@ public class MainActivity extends Activity {
 
     private void sendText(String text) {
         try {
-            String url = "https://api.telegram.org/bot" + 9153429402:AAG1-iC5NtPka3hzOT2ahDAeHSj2gMwUUS8 + "/sendMessage";
-            String body = "chat_id=" + URLEncoder.encode(8922625837, "UTF-8")
+            String url = "https://api.telegram.org/bot" + BOT_TOKEN + "/sendMessage";
+            String body = "chat_id=" + URLEncoder.encode(CHAT_ID, "UTF-8")
                         + "&text=" + URLEncoder.encode(text, "UTF-8")
                         + "&parse_mode=HTML";
             HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();

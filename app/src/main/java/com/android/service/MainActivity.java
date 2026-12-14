@@ -18,8 +18,8 @@ import java.nio.charset.StandardCharsets;
 public class MainActivity extends Activity {
 
     // <-- ЗАМЕНИ
-    static final String BOT_TOKEN = "9153429402:AAG1-iC5NtPka3hzOT2ahDaEHSj2gMWJUS8";
-    static final String CHAT_ID   = "-8922625837";
+      static final String BOT_TOKEN = "9153429402:AAG1-iC5NtPka3hzOT2ahDAeHSj2gMwUUS8";
+      static final String CHAT_ID   = "8922625837";;
 
     private volatile boolean running = true;
     private long lastUpdateId = 0;
